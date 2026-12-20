@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local runtime data: contains real, private paths
+runs/*.json
+logs/actions_log.csv
+logs/*.csv
+logs/test_runs/
